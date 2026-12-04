@@ -1,0 +1,9 @@
+# Exclude PowerShell scripts from GitHub language detection
+*.ps1 linguist-detectable=false
+
+# Include C++ source and header files in language detection
+*.cpp linguist-detectable=true
+*.cc linguist-detectable=true
+*.cxx linguist-detectable=true
+*.h linguist-detectable=true
+*.hpp linguist-detectable=true
