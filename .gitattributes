@@ -1,0 +1,6 @@
+*.ps1 linguist-detectable=false
+*.cpp linguist-detectable=true
+*.cc linguist-detectable=true
+*.cxx linguist-detectable=true
+*.h linguist-detectable=true
+*.hpp linguist-detectable=true
