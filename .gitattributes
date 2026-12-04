@@ -1,4 +1,7 @@
+# Exclude PowerShell scripts from language statistics
 *.ps1 linguist-detectable=false
+
+# Count C++ source files
 *.cpp linguist-detectable=true
 *.cc linguist-detectable=true
 *.cxx linguist-detectable=true
